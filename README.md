@@ -21,25 +21,6 @@
 
   ---
 
-  ## Featured Projects
-
-  **[PrintMuse](https://github.com/virend3rp/printmuse-inspiration)**
-  Full-stack print-on-demand e-commerce. TypeScript, Next.js, Go, PostgreSQL, AWS S3.
-
-  **[RAG Financial Chatbot](https://github.com/virend3rp/rag-financial-report-chatbot)**
-  Ask questions over annual reports. Python, FastAPI, LangChain, Pinecone.
-
-  **[Credit Risk Scoring](https://github.com/virend3rp/credit-risk-scoring-model)**
-  ML model with SHAP explainability. Python, XGBoost.
-
-  **[E-commerce Conversion Prediction](https://github.com/virend3rp/ecommerce-conversion-prediction)**
-  XGBoost on 12K+ sessions with a Streamlit ROI simulator. Python, SQL.
-
-  **[Algorithm Visualizer](https://github.com/virend3rp/algorithm-visualizer)**
-  BFS, DFS, Dijkstra — watch them run in real time. C++.
-
-  ---
-
   ## Find Me
 
   [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@virenderparasariya)
